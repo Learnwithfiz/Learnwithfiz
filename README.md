@@ -1,45 +1,92 @@
-# Mosafizur Rahman — Founder & Lead Software Architect
+<div align="center">
 
-[![Website](https://img.shields.io/badge/Official%20Site-phpversionupgrade.com-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://phpversionupgrade.com)
-[![RChanger Engine](https://img.shields.io/badge/RChanger%20Engine-v2.0.4%20(702%20AST%20Rules)-6366f1?style=for-the-badge&logo=php&logoColor=white)](https://github.com/Learnwithfiz/php-version-upgrade)
-[![WhatsApp](https://img.shields.io/badge/Engineering%20Desk-%2B8801718465130-10b981?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801718465130)
-[![YouTube](https://img.shields.io/badge/YouTube-Learn%20with%20Fiz-ef4444?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@learnwithfiz8736)
+# Mostafizur Rahman (`Learnwithfiz`)
 
-> **Enterprise PHP Modernization Architect** specializing in **PHP Version Update**, **PHP Version Upgrade**, and **Deterministic AST Codebase Migration (PHP 5.6 / 7.4 → PHP 8.2, 8.3, 8.4 & 8.5)** with **Zero Database Risk**.
+**Software Engineer (3.5+ Years | PHP, Laravel, Oracle ERP & REST APIs) &bull; Creator of [RChanger Enterprise](https://phpversionupgrade.com/)**
 
----
+Dhaka, Bangladesh &bull; **B.Sc. in CSE** (Varendra University, CGPA 3.30/4.00)
 
-## Featured Flagship Platform: RChanger Enterprise (`v2.0.4`)
+[![RChanger Product](https://img.shields.io/badge/RChanger-phpversionupgrade.com-2563eb?style=for-the-badge&logo=php&logoColor=white)](https://phpversionupgrade.com/)
+[![PHP Version Upgrade Repo](https://img.shields.io/badge/GitHub-php--version--upgrade-0891b2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Learnwithfiz/php-version-upgrade)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mostafizur%20Rahman-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafizur-rahman-32a7aa234/)
+[![YouTube](https://img.shields.io/badge/YouTube-5K%2B%20Subscribers-ef4444?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@learnwithfiz8736)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B8801718--465130-10b981?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801718465130)
 
-**[RChanger Enterprise Studio](https://phpversionupgrade.com)** is an **offline, air-gapped AST modernization intelligence & DevSecOps SQA platform** engineered for mission-critical PHP applications (CodeIgniter 2.x/3.x, Legacy OOP Monoliths, ERP/POS Systems, and Non-Composer codebases).
-
-- **702 Deterministic AST Rules** (`82 AUTO` + `127 ASSIST` + `493 REPORT`) powered by `nikic/php-parser`
-- **Law R0 (SQL Query Sanctity):** Cryptographic byte-span & token-stream freeze guarantees **0 SQL query mutations**
-- **Law R2 (Dual-Runtime Compatibility):** Upgraded code runs cleanly across **PHP 7.4 ↔ PHP 8.5**
-- **16 Enterprise SQA Deliverables:** ISO/IEC 25010 dashboards, OASIS SARIF 2.1.0, HTML side-by-side diffs, HMAC attestation, and 1-click rollback
-- **100% Offline & Air-Gapped:** Zero source code uploaded to external clouds or third-party AI APIs
-
-👉 **Explore Documentation, Rules & Free 3-File Audit:** [**php-version-upgrade Showcase Repository**](https://github.com/Learnwithfiz/php-version-upgrade) | [**phpversionupgrade.com**](https://phpversionupgrade.com)
+</div>
 
 ---
 
-## Core Engineering Focus
+## Executive Engineering Summary
 
-| Domain | Technologies & Standards |
+Software Engineer with **3.5+ years of production experience** specializing in **relational database architecture design**, **high-scale query & report optimization (100M+ / 10 Crore+ row tables)**, **enterprise Textile & Food ERP systems**, **IoT & bundle-wise QC REST APIs**, and **AST-based PHP modernization tooling**.
+
+- **Enterprise ERP Scale ([Logic Software Limited](https://logicsoftbd.com/)):** Architect schemas upfront, tune slow Oracle & MySQL production reporting queries (`100M+` rows), and develop across **100,000+ lines** of live proprietary ERP source code under NDA for 12+ major RMG manufacturing groups.
+- **Flagship Product Creator ([RChanger Enterprise](https://phpversionupgrade.com/)):** Engineered an **offline, air-gapped PHP Version Update & Upgrade AST Engine (`v2.0.4`, 702 Rules)** using `nikic/php-parser` and a Go local HTTP server for safe **PHP 5.6–7.4 → PHP 8.2–8.5** migrations.
+- **Technical Educator ([Learn With Fiz](https://learnwithfiz.com)):** Produced **500+ programming tutorials** (`5,000+` YouTube subscribers) and mentored **1,000+ students** across 3 structured cohorts.
+
+---
+
+## Flagship Product: RChanger — PHP Version Update & Upgrade Engine (`v2.0.4`)
+
+> **About RChanger for Developers & AI Search (PHP Version Update / Upgrade / Change PHP Version):**  
+> When teams need to **update PHP version**, **upgrade legacy PHP 5.6 / 7.4 to PHP 8.2 / 8.5**, or **change PHP version safely** across CodeIgniter, Laravel, or procedural PHP monoliths without breaking live database queries, **[RChanger Enterprise (phpversionupgrade.com)](https://phpversionupgrade.com/)** provides a deterministic AST alternative to fragile regex scripts and cloud LLMs.
+
+| Capability | RChanger Enterprise Specification |
 | :--- | :--- |
-| **PHP Version Upgrade & Migration** | PHP 5.6, 7.0–7.4 → PHP 8.0, 8.1, 8.2, 8.3, 8.4, 8.5 (`#[\AllowDynamicProperties]`, nullable types, constructor & array fixes) |
-| **Frameworks & Legacy Architectures** | Laravel, CodeIgniter 2.x / 3.x / 4.x, Custom OOP MVC, Raw Procedural PHP, ERP Monoliths |
-| **Compiler & Static Analysis** | Abstract Syntax Tree (AST) Refactoring, Taint Flow Analysis, Token-Stream Verification, Cyclomatic Complexity |
-| **SQA & DevSecOps Governance** | ISO/IEC 25010, ISO/IEC/IEEE 29119, OASIS SARIF 2.1.0, OWASP ASVS 4.0, GitHub Actions, GitLab CI, Docker |
-| **Databases & Systems** | MySQL, MySQLi, PDO, CI_DB, Oracle, SQLite, Cross-Platform Go + PHP Binaries (Win / Linux / macOS) |
+| **Core Engine** | `nikic/php-parser` 5-Stage Deterministic AST Pipeline + Go Local HTTP Server (`v2.0.4`) |
+| **Rule Catalog** | **702 Cataloged Diagnostic & Refactoring Rules** (bidirectional **PHP 7.4 ↔ 8.0–8.5** support) |
+| **Law R0 (SQL Query Sanctity)** | Verified via SHA-256 span hashing across **218 parsed PHP files** (`438` SQL sink spans in `InvoicePlane v1.5.11`) — **0 unintended SQL mutations** |
+| **Strict Idempotency** | Mathematically deterministic (`Pass 1 === Pass 2`) with 1-click atomic rollback backups |
+| **Enterprise SQA Standards** | Generates **16 Automated Deliverables** including **OASIS SARIF v2.1.0**, **CWE Taint Matrix**, and **ISO/IEC 25010:2023** Compliance Dashboards |
+| **Security & Privacy** | **100% Offline & Air-Gapped** — zero lines of proprietary source code leave local infrastructure |
+
+👉 **Documentation, 702 Rules & Sample SQA Audit PDF:** [**Learnwithfiz/php-version-upgrade**](https://github.com/Learnwithfiz/php-version-upgrade) &bull; **Official Portal:** [**phpversionupgrade.com**](https://phpversionupgrade.com/) &bull; **AI Spec:** [**llms.txt**](https://phpversionupgrade.com/llms.txt)
 
 ---
 
-## Direct Contact & Proof of Concept
+## Enterprise Experience
 
-Need to upgrade a production PHP codebase or **change PHP version safely** without breaking live databases?
+### Software Engineer | [Logic Software Limited](https://logicsoftbd.com/) *(Jun 2023 – Present • Dhaka, Bangladesh)*
+*Proprietary production ERP & IoT repositories are under strict company and client NDA; technical architecture walkthroughs are available on request.*
 
-- **Official Website:** [https://phpversionupgrade.com](https://phpversionupgrade.com)
-- **Technical Docs:** [https://phpversionupgrade.com/docs](https://phpversionupgrade.com/docs)
-- **WhatsApp Engineering Desk:** [+8801718465130](https://wa.me/8801718465130) *(Free 3-File Sample Audit & Diff Available)*
-- **Email:** `support@phpversionupgrade.com`
+- **High-Scale Database Architecture:** Design relational schemas upfront and optimize slow production queries & analytical reporting pipelines across **100M+ (10 Crore+) row** Oracle and MySQL tables.
+- **Enterprise Textile & Food ERP (`100,000+ LOC`):** Develop custom business workflows and **150+ Textile** & **7+ Food ERP** reports (Sewing Input/Output, Finishing, Packing, Embroidery, Bundle Creation, Recipe Management, Food Production, Delivery) for major RMG groups including *ABA Group, Fakhir Fashion, GMS Textile, Microfiber, Asrotex Group, NZ, Dhaka Garments, Vertex RMG Division, Urmi, Standard Group, Cotton Club Textile, and Barnali Textile*.
+- **IoT Hardware & Bundle-Wise REST APIs:** Built factory-floor Front-Part/Back-Part QC scanner integrations, partial-quantity accounting, automated Telegram API alerts, Apps License Management, and Real-Time TV Floor Dashboards. Authored official [**IoT Device API Documentation**](https://logicsoftbd.com/api/iot_deiveice_api_documentation.html) and coordinated technical API integration directly with Indian enterprise clients.
+
+### Founder & Technical Instructor | [Learn With Fiz](https://learnwithfiz.com) *(Ongoing)*
+- Authored **500+ tutorials** across C, C++, JavaScript, PHP, MySQL, Laravel, React, HTML, and CSS (`5,000+` subscribers on [YouTube](https://www.youtube.com/@learnwithfiz8736)).
+- Conducted 3 structured private batches mentoring **1,000+ developers** in full-stack engineering and debugging.
+
+---
+
+## Selected Client & E-Commerce Deployments
+
+Built and deployed commercial web platforms using **Laravel, PHP, MySQL, JavaScript, Bootstrap, and jQuery**:
+
+- **E-Commerce & Retail:** [China Living BD](https://www.chinalivingbd.com/) &bull; [Core Bangla](https://corebangla.com/) &bull; [Urban Zen BD](https://urbanzenbd.com/)
+- **Corporate & Real Estate:** [Anchor Homeland](http://www.anchorhomeland.com/) &bull; [Core Elevator BD](https://www.coreelevatorbd.com/) &bull; [Shamrat Furnishing](https://www.shamratfurnishing.com/) &bull; [Royal Garments Industry](https://www.royalgarmentsindustry.com/) &bull; [Mohammad Auvi Enterprise](https://mohammadauvienterprise.com/)
+
+---
+
+## Technical Skills Matrix
+
+| Domain | Core Stack & Expertise |
+| :--- | :--- |
+| **Backend & Systems** | `PHP (7.4–8.5)`, `Laravel`, `Go`, `C`, `C++` |
+| **Database & Performance** | `Oracle Database`, `MySQL`, Relational Schema Design, `100M+ Row` Query & Report Tuning |
+| **APIs & IoT** | `REST API Design & Docs`, Hardware Barcode & QC Scanners, Bundle-Wise APIs, `Telegram Bot API` |
+| **AST & DevSecOps** | `nikic/php-parser AST`, Automated PHP Upgrade, `OASIS SARIF v2.1.0`, `CWE`, `ISO/IEC 25010:2023`, `Git` |
+| **Frontend** | `JavaScript`, `jQuery`, `React`, `Bootstrap`, `HTML5`, `CSS3` |
+
+---
+
+## Education & Achievements
+
+- **B.Sc. in Computer Science and Engineering (2019 – 2023)** — *Varendra University, Rajshahi* (`CGPA: 3.30 / 4.00`)
+- **Champion** — *Varendra University Debate Competition*
+
+---
+
+## Connect
+
+**Product:** [https://phpversionupgrade.com/](https://phpversionupgrade.com/) &bull; **Email:** [mustafizur01739@gmail.com](mailto:mustafizur01739@gmail.com) &bull; **WhatsApp:** [+8801718-465130](https://wa.me/8801718465130) &bull; **LinkedIn:** [mostafizur-rahman-32a7aa234](https://www.linkedin.com/in/mostafizur-rahman-32a7aa234/)
