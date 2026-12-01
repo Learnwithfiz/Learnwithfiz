@@ -19,7 +19,7 @@
 - **16 Enterprise SQA Deliverables:** ISO/IEC 25010 dashboards, OASIS SARIF 2.1.0, HTML side-by-side diffs, HMAC attestation, and 1-click rollback
 - **100% Offline & Air-Gapped:** Zero source code uploaded to external clouds or third-party AI APIs
 
-👉 **Explore Documentation, Rules & Free 3-File Audit:** [**php-version-upgrade Showcase Repository**](./php-version-upgrade) | [**phpversionupgrade.com**](https://phpversionupgrade.com)
+👉 **Explore Documentation, Rules & Free 3-File Audit:** [**php-version-upgrade Showcase Repository**](https://github.com/Learnwithfiz/php-version-upgrade) | [**phpversionupgrade.com**](https://phpversionupgrade.com)
 
 ---
 
