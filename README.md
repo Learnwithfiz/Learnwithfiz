@@ -1,63 +1,45 @@
-![image](https://github.com/Learnwithfiz/Learnwithfiz/assets/124195671/7e164f61-89f4-43ed-a28e-e15310b6331a)<img width="100%" src=">  
+# Mosafizur Rahman — Founder & Lead Software Architect
 
-## Hi It's Learn with Fiz 👋
-#### I'm Mostafizur, a Full Stack Web Application Developer from  Bangladesh and  full time content creator. <a href="https://www.youtube.com/channel/UCItWEIurQ6zkr6nf9ogAlaQ">Learn with fiz (youtube)</a>
+[![Website](https://img.shields.io/badge/Official%20Site-phpversionupgrade.com-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://phpversionupgrade.com)
+[![RChanger Engine](https://img.shields.io/badge/RChanger%20Engine-v2.0.4%20(702%20AST%20Rules)-6366f1?style=for-the-badge&logo=php&logoColor=white)](https://github.com/Learnwithfiz/php-version-upgrade)
+[![WhatsApp](https://img.shields.io/badge/Engineering%20Desk-%2B8801718465130-10b981?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801718465130)
+[![YouTube](https://img.shields.io/badge/YouTube-Learn%20with%20Fiz-ef4444?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@learnwithfiz8736)
 
+> **Enterprise PHP Modernization Architect** specializing in **PHP Version Update**, **PHP Version Upgrade**, and **Deterministic AST Codebase Migration (PHP 5.6 / 7.4 → PHP 8.2, 8.3, 8.4 & 8.5)** with **Zero Database Risk**.
 
-I am a passionate computer science teacher. I have been teaching programming languages, web development free and paid course thousend of Bangla-speaking students worldwide through my YouTube channel for the last 2 years.After completing my B.sc in computer science and engineering  in January 2023, I am improving my web development skills. Every day I want to learn something new and share my knowledge with my students and others.
+---
 
+## Featured Flagship Platform: RChanger Enterprise (`v2.0.4`)
 
+**[RChanger Enterprise Studio](https://phpversionupgrade.com)** is an **offline, air-gapped AST modernization intelligence & DevSecOps SQA platform** engineered for mission-critical PHP applications (CodeIgniter 2.x/3.x, Legacy OOP Monoliths, ERP/POS Systems, and Non-Composer codebases).
 
-<a  href="https://www.facebook.com/mustafizurrahaman.arif/"><img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/9adcff6afda303fb7fcead92954bad819fa7a4bd/topics/facebook/facebook.png"></a>      &nbsp;&nbsp;      <a  href="https://www.youtube.com/channel/UCItWEIurQ6zkr6nf9ogAlaQ"><img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/d744245de144b89f3e3462949e08bfc91eda7fcf/topics/youtube/youtube.png"></a> &nbsp;&nbsp;      <a  href="https://www.learnwithfiz.com/"><img width="35" height="35" src="https://www.freepnglogos.com/uploads/logo-website-png/logo-website-website-logo-png-transparent-background-background-15.png"></a> &nbsp;&nbsp;      <a  href="https://m.facebook.com/Learn-With-Fiz-100901461681318/"><img width="35" height="35" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtKcO1NQaFWcTuS7odOunSJ7QcI3JnO1z9UZNjoOgGged9wQ0&s"></a>
+- **702 Deterministic AST Rules** (`82 AUTO` + `127 ASSIST` + `493 REPORT`) powered by `nikic/php-parser`
+- **Law R0 (SQL Query Sanctity):** Cryptographic byte-span & token-stream freeze guarantees **0 SQL query mutations**
+- **Law R2 (Dual-Runtime Compatibility):** Upgraded code runs cleanly across **PHP 7.4 ↔ PHP 8.5**
+- **16 Enterprise SQA Deliverables:** ISO/IEC 25010 dashboards, OASIS SARIF 2.1.0, HTML side-by-side diffs, HMAC attestation, and 1-click rollback
+- **100% Offline & Air-Gapped:** Zero source code uploaded to external clouds or third-party AI APIs
 
-### 👨🏽‍💻   My Skills & Videos: 
-##### 👉Skills: 
-<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png">&nbsp;&nbsp;&nbsp;&nbsp;<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png">  &nbsp;&nbsp;&nbsp;&nbsp;     <img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png">&nbsp;&nbsp;&nbsp;&nbsp;<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png">&nbsp;&nbsp;&nbsp;&nbsp;<img width="55" height="45" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/jquery/jquery.png">&nbsp;&nbsp; &nbsp;&nbsp;<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png">&nbsp;&nbsp; &nbsp;&nbsp;  <img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png">&nbsp;&nbsp; &nbsp;&nbsp;<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png">&nbsp;&nbsp; &nbsp;&nbsp;;<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/ccc16358ac4530c6a69b1b80c7223cd2744dea83/topics/php/php.png">&nbsp;&nbsp; &nbsp;&nbsp;<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/8be26d91eb231fec0b8856359979ac09f27173fd/topics/ajax/ajax.png">&nbsp;&nbsp; &nbsp;&nbsp;<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/56a826d05cf762b2b50ecbe7d492a839b04f3fbf/topics/laravel/laravel.png">&nbsp;&nbsp; &nbsp;&nbsp;<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/f3e22f0dca2be955676bc70d6214b95b13354ee8/topics/c/c.png">&nbsp;&nbsp; &nbsp;&nbsp;<a href="https://youtube.com/playlist?list=PLTmFffuXWQFkNYiGXr3Un6pqJZRi-eAtl"><img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/jquery/jquery.png"></a>  &nbsp;&nbsp; &nbsp;&nbsp;
-         
-    
-##### 👉Others Skills & Videos: 
+👉 **Explore Documentation, Rules & Free 3-File Audit:** [**php-version-upgrade Showcase Repository**](./php-version-upgrade) | [**phpversionupgrade.com**](https://phpversionupgrade.com)
 
-<a href="https://youtube.com/playlist?list=PLTmFffuXWQFn9v1yZXS5RHyhaD6WuH5MO"><img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/f3e22f0dca2be955676bc70d6214b95b13354ee8/topics/c/c.png"></a>&nbsp;&nbsp; &nbsp;&nbsp; <a href="https://youtube.com/playlist?list=PLTmFffuXWQFkfmPpPdDFHjLF-lcHd4Mer"><img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></a>  &nbsp;&nbsp; &nbsp;&nbsp;<a href="https://youtube.com/playlist?list=PLTmFffuXWQFnnSwHxySphzP-doVA2-7LF"><img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/ccc16358ac4530c6a69b1b80c7223cd2744dea83/topics/php/php.png"></a>  &nbsp;&nbsp; &nbsp;&nbsp;<a href="https://youtube.com/playlist?list=PLTmFffuXWQFkNYiGXr3Un6pqJZRi-eAtl"><img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/jquery/jquery.png"></a>  &nbsp;&nbsp; &nbsp;&nbsp;
-<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/180320cffc25f4ed1bbdfd33d4db3a66eeeeb358/topics/cpp/cpp.png"> &nbsp;&nbsp; &nbsp;&nbsp;<img width="35" height="35" src="https://raw.githubusercontent.com/github/explore/5b3600551e122a3277c2c5368af2ad5725ffa9a1/topics/java/java.png"> &nbsp;&nbsp; &nbsp;&nbsp;
-### 🌍Tutorials
-<ul><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFm7C-nLxeolxOJmPpn79spq">Qr Code scanning using Php ,Mysql & JS </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFnnSwHxySphzP-doVA2-7LF"> Back End Development using  Php & Mysql & AJAX/AXIOS </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFntbwoULYdSJS18gkLbfk45"> Laravel Tutorial </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFldSxaa5lXApi2vhqaVUTA8"> AJAX/AXIOS CRUD  </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFkfmPpPdDFHjLF-lcHd4Mer"> JavaScript Live Project  </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFkC66HaDxLZo_ugncJwBQJ8"> JavaScript  Banking System </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFkfmPpPdDFHjLF-lcHd4Mer"> JavaScript Live Project  </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFmlgchrB_1gQn0e2QPziKaN"> JavaScript Image Filtering </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFlJ9pVlpF3H9DUxIZhdq7y_"> JavaScript ES6 Tutorial </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFkNYiGXr3Un6pqJZRi-eAtl"> JQuery Basic to Advanced with project </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFld_eHclUFq6269DH4_RZo5"> HTML full playlist </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFlnz__E3ZKV7ERaDlTTTJfX"> CSS Tutorial </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFn9v1yZXS5RHyhaD6WuH5MO"> C Program full tutorial </a></li><li><a href="https://youtube.com/playlist?list=PLTmFffuXWQFlQChkq2B2jrDJh-oKg5Cqz"> C++ </a></li></ul>
+---
 
-##### <a href="https://www.youtube.com/channel/UCItWEIurQ6zkr6nf9ogAlaQ">👉Search more Videos</a>
+## Core Engineering Focus
 
-<br><br>
+| Domain | Technologies & Standards |
+| :--- | :--- |
+| **PHP Version Upgrade & Migration** | PHP 5.6, 7.0–7.4 → PHP 8.0, 8.1, 8.2, 8.3, 8.4, 8.5 (`#[\AllowDynamicProperties]`, nullable types, constructor & array fixes) |
+| **Frameworks & Legacy Architectures** | Laravel, CodeIgniter 2.x / 3.x / 4.x, Custom OOP MVC, Raw Procedural PHP, ERP Monoliths |
+| **Compiler & Static Analysis** | Abstract Syntax Tree (AST) Refactoring, Taint Flow Analysis, Token-Stream Verification, Cyclomatic Complexity |
+| **SQA & DevSecOps Governance** | ISO/IEC 25010, ISO/IEC/IEEE 29119, OASIS SARIF 2.1.0, OWASP ASVS 4.0, GitHub Actions, GitLab CI, Docker |
+| **Databases & Systems** | MySQL, MySQLi, PDO, CI_DB, Oracle, SQLite, Cross-Platform Go + PHP Binaries (Win / Linux / macOS) |
 
-### 👨🏻‍🎓   Education
+---
 
-B.Sc. in Computer Science & Engineering <br>
-Varendra University <br>
-Rajshahi, Bangladesh. <br>
-<br><br>
-### 👨🏻‍ Language 
-<ul><li>Bangla : Native</li><li>English : Intermediate</li></ul>
-<br><br>
+## Direct Contact & Proof of Concept
 
-### 👨🏻‍ Sports/Hobby 
-<ul><li>🏏 Cricket, ⚽ Football, </li> <li>  🏃‍♂️ Running, 🚶‍♂️ Walking  ✈️ Travelling</li></ul>
-<br><br>
+Need to upgrade a production PHP codebase or **change PHP version safely** without breaking live databases?
 
-### 🏅 Awards :
- <ul><li>4.2k subscribers currently</li><li>Debate Champion & best Debater from VU 2022</li></ul>
- 
-###### <p> All rights reserved by Learn with fiz@2023</p>
-
-
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/Learnwithfiz)  
-
-<a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a> 
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Learnwithfiz)](https://github.com/ryo-ma/github-profile-trophy)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Learnwithfiz)](https://github.com/anuraghazra/github-readme-stats)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Learnwithfiz&show_icons=true)  
-
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=Learnwithfiz)  
-
-![GitHub streak stats](https://streak-stats.demolab.com/?user=Learnwithfiz)  
-
-![Profile views](https://gpvc.arturio.dev/Learnwithfiz)  
+- **Official Website:** [https://phpversionupgrade.com](https://phpversionupgrade.com)
+- **Technical Docs:** [https://phpversionupgrade.com/docs](https://phpversionupgrade.com/docs)
+- **WhatsApp Engineering Desk:** [+8801718465130](https://wa.me/8801718465130) *(Free 3-File Sample Audit & Diff Available)*
+- **Email:** `support@phpversionupgrade.com`
